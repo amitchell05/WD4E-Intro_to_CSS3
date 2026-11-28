@@ -1,4 +1,50 @@
-body{
-  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   font-size: 150%;
+  background-color: lightgrey;
 }
+
+header {
+
+}
+
+nav {
+
+}
+
+main {
+
+}
+
+footer {
+
+}
+
+li {
+  display: inline-block;
+  width: 27%;
+  text-align: center;
+  height: 100px;
+  background-color: yellow;
+  line-height: 100px;
+}
+
+h1 {
+
+}
+
+p {
+
+}
+
+/**
+Properties
+* font-family
+* font-size
+* background-color
+* display
+* width
+* text-align
+* color
+* line-height
+**/

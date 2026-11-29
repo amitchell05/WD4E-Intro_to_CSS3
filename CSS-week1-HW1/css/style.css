@@ -64,6 +64,11 @@ a:visited {
   color: #E9CE96;
 }
 
+img {
+  display: block;
+  margin-inline: auto;
+}
+
 /**
 Properties
 * font-family

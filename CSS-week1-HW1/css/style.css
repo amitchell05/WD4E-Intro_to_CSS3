@@ -1,38 +1,61 @@
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 150%;
+  background-color: #1E430E;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.125rem;
 }
 
-header, footer {
-  background-color: lightgrey;
+header {
+  background-color: #1D5934;
+  border-radius: 1rem;
+  padding: 0.25rem;
 }
 
 nav {
-  background-color: lightblue;
+  background-color: #103D21;
+  border-radius: 1rem;
 }
 
 main {
-  background-color: yellow;
-  font-size: 75%;
+  background-color: #1D5934;
+  border-radius: 1rem;
+  font-size: 1rem;
+  padding: 0.25rem;
 }
 
 footer {
-  font-size: 65%;
+  background-color: #1D5934;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  padding: 0.25rem;
+  text-align: center;
 }
 
 li {
   display: inline-block;
-  width: 27%;
+  margin: 0.75rem;
+  width: 29%;
 }
 
 h1 {
-  color: darkblue;
-  font-family: cursive, serif;
+  color: #E9CE96;
+  font-family: Georgia, serif;
   text-align: center;
 }
 
 p {
-  line-height: 25px;
+  line-height: 1.5;
+}
+
+a {
+  color: #F8F34E;
+}
+
+a:visited {
+  color: #E9CE96;
 }
 
 /**

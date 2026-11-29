@@ -11,33 +11,35 @@ body {
 header {
   background-color: #1D5934;
   border-radius: 1rem;
-  padding: 0.25rem;
+  padding: 1rem;
 }
 
 nav {
   background-color: #103D21;
   border-radius: 1rem;
+  margin-bottom: 1rem;
 }
 
 main {
   background-color: #1D5934;
   border-radius: 1rem;
   font-size: 1rem;
-  padding: 0.25rem;
+  padding: 1rem;
 }
 
 footer {
   background-color: #1D5934;
   border-radius: 1rem;
   font-size: 0.875rem;
-  padding: 0.25rem;
+  padding: 1rem;
   text-align: center;
 }
 
 li {
   display: inline-block;
   margin: 0.75rem;
-  width: 29%;
+  width: 170px;
+  vertical-align: middle;
 }
 
 h1 {
@@ -48,6 +50,10 @@ h1 {
 
 p {
   line-height: 1.5;
+}
+
+ul {
+  margin: 0;
 }
 
 a {

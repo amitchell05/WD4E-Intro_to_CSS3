@@ -17,7 +17,9 @@ header {
 nav {
   background-color: #103D21;
   border-radius: 1rem;
+  display: inline-block;
   margin-bottom: 1rem;
+  width: 80%;
 }
 
 main {
@@ -35,12 +37,12 @@ footer {
   text-align: center;
 }
 
-li {
+/* li {
   display: inline-block;
   margin: 0.75rem;
   width: 170px;
   vertical-align: middle;
-}
+} */
 
 h1 {
   color: #E9CE96;

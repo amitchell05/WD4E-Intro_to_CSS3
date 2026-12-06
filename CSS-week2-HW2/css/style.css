@@ -53,13 +53,10 @@ ul {
   flex-direction: row;
   flex-wrap: wrap;
   gap: 30px;
+  list-style-type: none;
   justify-content: center;
   margin-inline: 1rem;
   padding: 0;
-}
-
-li {
-  list-style-type: none;
 }
 
 a {

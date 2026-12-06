@@ -79,6 +79,9 @@ header img {
 .grid-container {
   display: grid;
   grid-template-columns: 40% 40%;
+  align-items: center;
+  justify-content: space-evenly;
+  row-gap: 0.625rem;
 }
 
 .grid-container img {

@@ -1,0 +1,82 @@
+body {
+  background-color: #1E430E;
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.125rem;
+}
+
+header {
+  background-color: #1D5934;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+nav {
+  background-color: #103D21;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+main {
+  background-color: #1D5934;
+  border-radius: 1rem;
+  font-size: 1rem;
+  padding: 1rem;
+}
+
+footer {
+  background-color: #1D5934;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  padding: 1rem;
+  text-align: center;
+}
+
+li {
+  display: inline-block;
+  margin: 0.75rem;
+  width: 170px;
+  vertical-align: middle;
+}
+
+h1 {
+  color: #E9CE96;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+p {
+  line-height: 1.5;
+}
+
+ul {
+  margin: 0;
+}
+
+a {
+  color: #F8F34E;
+}
+
+a:visited {
+  color: #E9CE96;
+}
+
+header img {
+  display: block;
+  margin-inline: auto;
+}
+
+/**
+Properties
+* font-family
+* font-size
+* background-color
+* display
+* width
+* text-align
+* color
+* line-height
+**/

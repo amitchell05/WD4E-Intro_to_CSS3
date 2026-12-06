@@ -15,7 +15,6 @@ header {
 }
 
 nav {
-  background-color: #103D21;
   border-radius: 1rem;
   display: inline-block;
   margin-bottom: 1rem;
@@ -45,7 +44,7 @@ footer {
 } */
 
 h1 {
-  color: #E9CE96;
+  color: #FAECD6;
   font-family: Georgia, serif;
   text-align: center;
 }
@@ -59,26 +58,15 @@ ul {
 }
 
 a {
-  color: #F8F34E;
+  color: #FAECD6;
 }
 
 a:visited {
-  color: #E9CE96;
+  color: #E1F2D4;
 }
 
 header img {
-  display: block;
-  margin-inline: auto;
+  position: relative;
+  top: 20px;
+  width: 10%;
 }
-
-/**
-Properties
-* font-family
-* font-size
-* background-color
-* display
-* width
-* text-align
-* color
-* line-height
-**/

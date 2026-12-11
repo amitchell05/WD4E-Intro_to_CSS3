@@ -5,15 +5,18 @@
   --color-light-blue: #A6CFD5; /* Light Blue */
   --color-white: #FFFFFF;
   --color-black: #000000;
+
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 nav {
-  border: solid;
-  border-radius: 2.25rem;
+  background-color: var(--color-light-blue);
+  border-radius: 3rem;
+  column-gap: 8rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-around;
+  justify-content: center;
   padding: 0.75rem;
 }
 
@@ -26,6 +29,15 @@ nav > ul {
   margin: 0;
   padding: 0;
   text-align: center;
+}
+
+.link {
+  color: var(--black);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
 }
 
 .skip-content {

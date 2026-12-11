@@ -13,6 +13,16 @@ body {
   margin: 1rem;
 }
 
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+figure {
+  margin: 0;
+}
+
 nav {
   background-color: var(--color-light-blue);
   border-radius: 3rem;
@@ -72,3 +82,14 @@ nav img {
   height: auto;
 }
 
+.game-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 2fr));
+  gap: 1rem;
+}
+
+.game-gallery img {
+  max-width: 100%;
+  height: auto;
+  display: block; 
+}

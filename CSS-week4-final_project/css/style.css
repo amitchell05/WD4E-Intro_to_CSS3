@@ -9,6 +9,10 @@
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+body {
+  margin: 1rem;
+}
+
 nav {
   background-color: var(--color-light-blue);
   border-radius: 3rem;
@@ -28,11 +32,24 @@ nav > ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
+  row-gap: 1rem;
   text-align: center;
 }
 
+nav > figure {
+  background-color: var(--color-white);
+  border-style: dashed;
+  border-radius: 3rem;
+  margin: 0;
+}
+
+nav img {
+  display: block;
+  padding: 0.5rem;
+}
+
 .link {
-  color: var(--black);
+  color: var(--color-black);
   text-decoration: none;
 }
 

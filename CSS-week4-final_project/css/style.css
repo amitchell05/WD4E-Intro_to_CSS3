@@ -10,7 +10,13 @@
 }
 
 body {
-  margin: 1rem;
+  margin: 0;
+}
+
+header, main, .footer-content {
+  margin: 0 auto;
+  max-width: 1440px;
+  width: 100%;
 }
 
 ul {
@@ -21,6 +27,11 @@ ul {
 
 figure {
   margin: 0;
+}
+
+img {
+  display: block;
+  width: 100%;
 }
 
 nav {
@@ -54,8 +65,12 @@ nav > figure {
 }
 
 nav img {
-  display: block;
   padding: 0.5rem;
+  width: 50px;
+}
+
+footer {
+  text-align: center;
 }
 
 .link {
@@ -82,14 +97,12 @@ nav img {
   height: auto;
 }
 
-.game-gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 2fr));
-  gap: 1rem;
+.image-galler {
+  display: flex;
 }
 
-.game-gallery img {
-  max-width: 100%;
-  height: auto;
-  display: block; 
+.game-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
 }

@@ -148,17 +148,25 @@ footer {
   gap: 1rem;
 }
 
+.game-gallery img,
 .image-gallery img {
-  max-width: 450px;
   height: 250px;
   object-fit: cover;
   object-position: center;
+}
+
+.image-gallery img {
+  max-width: 450px
 }
 
 .game-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
   gap: 1rem;
+}
+
+.game-gallery li:nth-child(even) img {
+  border: 3px outset #0D5977;
 }
 
 .hero-image img,

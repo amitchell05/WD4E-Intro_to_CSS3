@@ -17,6 +17,10 @@
 
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
+  min-height: 100dvh;
+  min-height: 100vh; /* Fallback for browsers that don't support the 'dvh' unit */
+  display: flex;
+  flex-direction: column;
 }
 
 body, a {
@@ -30,11 +34,11 @@ header, main, .footer-content {
 }
 
 main, header {
-  padding: 0 1rem;
+  padding: 0 1.5rem;
 }
 
 header {
-  padding-top: 1rem;
+  padding-top: 1.5rem;
 }
 
 ul {
@@ -42,7 +46,7 @@ ul {
 }
 
 p, header, nav, main, h2, h3, .image-gallery {
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 h1 {
@@ -86,9 +90,14 @@ nav img {
   width: 50px;
 }
 
+figcaption {
+  text-align: center;
+}
+
 footer {
   background-color: var(--color-light-purple);
   padding: 2rem 1rem;
+  margin-top: auto;
   text-align: center;
 }
 
@@ -125,6 +134,9 @@ footer {
 
 .image-gallery img {
   max-width: 450px;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
 }
 
 .game-gallery {

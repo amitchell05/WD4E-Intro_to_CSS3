@@ -29,8 +29,24 @@ header, main, .footer-content {
   width: 100%;
 }
 
+main, header {
+  padding: 0 1rem;
+}
+
+header {
+  padding-top: 1rem;
+}
+
 ul {
   list-style-type: none;
+}
+
+p, header, nav, main, h2, h3, .image-gallery {
+  margin-bottom: 1rem;
+}
+
+h1 {
+  color: var(--color-pink);
 }
 
 img {
@@ -42,6 +58,7 @@ nav {
   background-color: var(--color-light-blue);
   border-radius: 3rem;
   column-gap: 8rem;
+  row-gap: 1rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -71,6 +88,7 @@ nav img {
 
 footer {
   background-color: var(--color-light-purple);
+  padding: 2rem 1rem;
   text-align: center;
 }
 
@@ -101,10 +119,24 @@ footer {
 .image-gallery {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.image-gallery img {
+  max-width: 450px;
 }
 
 .game-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
   gap: 1rem;
+}
+
+.hero-image,
+.game-gallery img,
+.image-gallery img {
+  border-radius: 1rem;
+  border: 3px outset var(--color-pink);
+  padding: 0.5rem;
 }

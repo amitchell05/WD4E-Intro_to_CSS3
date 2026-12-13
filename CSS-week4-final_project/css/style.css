@@ -18,22 +18,27 @@
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   min-height: 100dvh;
-  min-height: 100vh; /* Fallback for browsers that don't support the 'dvh' unit */
+  min-height: 100vh;
+  /* Fallback for browsers that don't support the 'dvh' unit */
   display: flex;
   flex-direction: column;
 }
 
-body, a {
+body,
+a {
   color: var(--color-purple);
 }
 
-header, main, .footer-content {
+header,
+main,
+.footer-content {
   margin: 0 auto;
   max-width: 1440px;
   width: 100%;
 }
 
-main, header {
+main,
+header {
   padding: 0 1.5rem;
 }
 
@@ -45,7 +50,13 @@ ul {
   list-style-type: none;
 }
 
-p, header, nav, main, h2, h3, .image-gallery {
+p,
+header,
+nav,
+main,
+h2,
+h3,
+.image-gallery {
   margin-bottom: 1.5rem;
 }
 
@@ -70,7 +81,7 @@ nav {
   padding: 0.75rem;
 }
 
-nav > ul {
+nav>ul {
   display: inline-flex;
   justify-content: center;
   column-gap: 1.75rem;
@@ -79,7 +90,7 @@ nav > ul {
   text-align: center;
 }
 
-nav > figure {
+nav>figure {
   background-color: var(--color-white);
   border-style: dashed;
   border-radius: 3rem;
@@ -104,11 +115,16 @@ footer {
 .link {
   color: var(--color-black);
   text-decoration: none;
+  transition:
+    background-color 0.3s ease, text-decoration 0.3s ease;
+  padding: 0.5rem;
+  border-radius: 1rem;
 }
 
 .link:hover {
-  text-decoration: underline;
+  background-color: #D0F1F5;
 }
+
 
 .skip-content {
   position: absolute;
@@ -145,7 +161,7 @@ footer {
   gap: 1rem;
 }
 
-.hero-image,
+.hero-image img,
 .game-gallery img,
 .image-gallery img {
   border-radius: 1rem;

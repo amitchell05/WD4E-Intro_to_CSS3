@@ -1,16 +1,26 @@
 :root {
-  --color-purple: #320E3B; /* Dark Amethyst */
-  --color-pink: #E56399; /* Sweet Peony */
-  --color-medium-blue: #7F96FF; /* Wisteria Blue */
-  --color-light-blue: #A6CFD5; /* Light Blue */
+  --color-purple: #320E3B;
+  --color-pink: #A1124B;
+  --color-light-purple: #B3C1FF;
+  --color-light-blue: #A6CFD5;
   --color-white: #FFFFFF;
   --color-black: #000000;
+}
 
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body, a {
+  color: var(--color-purple);
 }
 
 header, main, .footer-content {
@@ -21,12 +31,6 @@ header, main, .footer-content {
 
 ul {
   list-style-type: none;
-  margin: 0;
-  padding: 0;
-}
-
-figure {
-  margin: 0;
 }
 
 img {
@@ -50,9 +54,6 @@ nav > ul {
   justify-content: center;
   column-gap: 1.75rem;
   flex-wrap: wrap;
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
   row-gap: 1rem;
   text-align: center;
 }
@@ -61,7 +62,6 @@ nav > figure {
   background-color: var(--color-white);
   border-style: dashed;
   border-radius: 3rem;
-  margin: 0;
 }
 
 nav img {
@@ -70,6 +70,7 @@ nav img {
 }
 
 footer {
+  background-color: var(--color-light-purple);
   text-align: center;
 }
 
@@ -97,8 +98,9 @@ footer {
   height: auto;
 }
 
-.image-galler {
+.image-gallery {
   display: flex;
+  flex-wrap: wrap;
 }
 
 .game-gallery {
